@@ -31,11 +31,11 @@ Windows 10 and 11, 64-bit · No account needed
 
 Cut a clip down to the best part without losing quality. **Copy for Discord** makes it small enough to upload, so you only have to press <kbd>Ctrl</kbd> + <kbd>V</kbd>. You can also export a vertical video for phones, a GIF, or only the sound.
 
-## Every sound on its own track
+## Set it once, then just play
 
-<img src="images/screenshot-sound.png" width="100%" alt="Sound settings in Replade with separate tracks for the game, microphone, Discord and Spotify">
+<img src="images/screenshot-replay.png" width="100%" alt="Replay settings in Replade: when replay runs, the clip length and the save shortcut">
 
-Give the game, your microphone, Discord and your music their own tracks. If voice chat was too loud, turn only that down later. You can also record just the game, or everything except one app. This needs Windows 11 or an up-to-date Windows 10.
+Replay starts with your game and stops after you close it. You choose how far back it reaches and which keys save a clip. Add more shortcuts if you like, each with its own length, such as a short one for a quick kill and a long one for a whole round.
 
 ## Save your first clip
 
